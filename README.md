@@ -4,6 +4,10 @@ Evidence-grounded, multi-agent audit investigation platform for enterprise procu
 
 The system reports potential concerns for human review. It never determines that fraud occurred.
 
+**Live demo (view only, made-up data): https://auditmind-demo.vercel.app**
+
+![How one problem travels through the system](docs/figures/workflow.png)
+
 **There is no sign-in.** Every request acts as one local user (`LOCAL_USER_EMAIL`, by default the demo audit manager). Run it only on your own machine and never expose it to a network.
 
 ## Status
