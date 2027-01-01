@@ -47,7 +47,7 @@ From docs dated 2026-12-30, not re-run on 2027-01-01 (except the checks above):
 Seen in the code on 2027-01-01:
 - Job queues are PostgreSQL claim functions. `docs/architecture/02-system.md` still says
   Redis with `arq`, and shows a mock MCP server and tracing that are not built.
-- Not a git repository.
+- A git repository since 2027-01-01 (commit and push only when asked).
 
 ## UI (redesigned 2027-01-01)
 Plain everyday words (`frontend/components/plain.ts`); light theme, dark sidebar, lime and lilac
@@ -59,7 +59,8 @@ Public demo = one view-only container: `deploy/Dockerfile` + `render.yaml` (Rend
 `READ_ONLY=true` refuses every change; `SEARCH_MODE=text` avoids loading local models; no Neo4j,
 so "Who is linked" is hidden. Data is seeded and checked at image build time.
 Verified locally with a 512 MB limit (about 330 MB used). Test: `docker build -f deploy/Dockerfile .`
-Still needed (ask first): private GitHub repo and push, then the owner signs in to Render and
+Code is on the private repo `om0710/auditmind-ai` (branch `main`). `.github/workflows/ci.yml` is
+not pushed: the gh login lacks the `workflow` scope. Still needed: the owner signs in to Render and
 picks the repo as a Blueprint. Not live yet.
 
 ## Open change list
@@ -69,5 +70,5 @@ until they say the list is complete.
 On 2027-01-01 the app was started locally (health check ok with Neo4j).
 
 ## Possible next steps (not yet approved)
-1. `git init` and commit.  2. Fix the stale design doc.
-3. Try one investigation with the model on (paid).
+1. Fix the stale design doc.
+2. Try one investigation with the model on (paid).
