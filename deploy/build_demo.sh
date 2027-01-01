@@ -34,3 +34,5 @@ SEED_OUTPUT_DIR=/tmp/seed .venv/bin/python -m app.demo.seed
 PYTHONPATH=. .venv/bin/python /srv/build_demo.py
 $PG/pg_ctl -D $state/pg -m fast -w stop
 rm -rf /tmp/models /tmp/seed
+# start.sh copies the database, possibly as another user. It holds made-up data only.
+chmod -R a+rX $state

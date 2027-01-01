@@ -1,5 +1,5 @@
 # Used by deploy/Dockerfile (public demo). Keep secrets and local data out of the image.
-.env
+**/.env*
 .local
 data
 **/.venv

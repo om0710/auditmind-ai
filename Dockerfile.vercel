@@ -27,5 +27,6 @@ COPY --from=web /srv/.next/static /srv/web/.next/static
 COPY deploy/build_demo.sh deploy/build_demo.py deploy/start.sh /srv/
 USER app
 RUN bash /srv/build_demo.sh
+ENV PORT=10000
 EXPOSE 10000
 CMD ["bash", "/srv/start.sh"]

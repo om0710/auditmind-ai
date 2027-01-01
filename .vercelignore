@@ -1,0 +1,14 @@
+# Not uploaded to Vercel. Keep secrets and local data on this computer.
+.env
+.local
+data
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+.git
+backend/tests
+.vercel
+**/.env*

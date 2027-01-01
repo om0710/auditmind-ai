@@ -55,13 +55,14 @@ Plain everyday words (`frontend/components/plain.ts`); light theme, dark sidebar
 `.local/before-redesign.tgz`.
 
 ## Deploy (2027-01-01)
-Public demo = one view-only container: `deploy/Dockerfile` + `render.yaml` (Render free plan).
-`READ_ONLY=true` refuses every change; `SEARCH_MODE=text` avoids loading local models; no Neo4j,
-so "Who is linked" is hidden. Data is seeded and checked at image build time.
-Verified locally with a 512 MB limit (about 330 MB used). Test: `docker build -f deploy/Dockerfile .`
-Code is on the private repo `om0710/auditmind-ai` (branch `main`). `.github/workflows/ci.yml` is
-not pushed: the gh login lacks the `workflow` scope. Still needed: the owner signs in to Render and
-picks the repo as a Blueprint. Not live yet.
+Public demo = one view-only container: `Dockerfile.vercel` + `deploy/`. `READ_ONLY=true` refuses
+every change; `SEARCH_MODE=text` avoids local models; no Neo4j, so "Who is linked" is hidden.
+**Live since 2027-01-01: https://auditmind-demo.vercel.app** (Vercel Hobby, container runtime Beta,
+project `auditmind-demo`, env `PORT=10000`). Render was dropped: it asked for a credit card.
+Redeploy: `npx vercel@latest deploy --prod` (`.vercelignore` keeps `.env*` and `.local/` out).
+The Vercel project is also connected to the GitHub repo, so a push to `main` should redeploy.
+Code: private repo `om0710/auditmind-ai`; `.github/workflows/ci.yml` is not pushed (gh login lacks
+`workflow` scope). Next: LinkedIn post.
 
 ## Open change list
 `docs/ui-feedback.md`: the owner is collecting changes. Add each one there; implement nothing
