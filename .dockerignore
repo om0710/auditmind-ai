@@ -1,0 +1,10 @@
+# Used by deploy/Dockerfile (public demo). Keep secrets and local data out of the image.
+.env
+.local
+data
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache

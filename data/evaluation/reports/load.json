@@ -1,0 +1,53 @@
+{
+  "measured_at": "2026-12-30T17:24:49+00:00",
+  "limits": "One laptop with 8 GB of memory, which also ran the load generator and other programs. One API process, one organization with demo data, no model, no Neo4j, no Redis. Not a capacity figure for a server.",
+  "seconds_per_level": 10,
+  "paths": [
+    "/api/dashboard/risk",
+    "/api/cases",
+    "/api/vendors?limit=50",
+    "/api/invoices?limit=50",
+    "/api/auth/me"
+  ],
+  "investigations": {
+    "workers": 3,
+    "worker_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "cases": 19,
+    "awaiting_review": 19,
+    "cases_with_duplicated_work": 0,
+    "seconds_including_worker_start": 9.9
+  },
+  "reads": [
+    {
+      "concurrent_users": 1,
+      "requests": 1416,
+      "errors": 0,
+      "per_second": 141.6,
+      "median_ms": 3,
+      "p95_ms": 15,
+      "p99_ms": 76
+    },
+    {
+      "concurrent_users": 10,
+      "requests": 1542,
+      "errors": 0,
+      "per_second": 154.2,
+      "median_ms": 37,
+      "p95_ms": 149,
+      "p99_ms": 205
+    },
+    {
+      "concurrent_users": 50,
+      "requests": 1473,
+      "errors": 0,
+      "per_second": 147.3,
+      "median_ms": 338,
+      "p95_ms": 495,
+      "p99_ms": 580
+    }
+  ]
+}

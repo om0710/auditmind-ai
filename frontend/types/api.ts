@@ -1,0 +1,36 @@
+// Names for the types generated from the API definition (`make types`).
+import type { components } from "./openapi";
+
+type Schema = components["schemas"];
+export type Me = Schema["MeOut"];
+export type User = Schema["UserOut"];
+export type AuditEntry = Schema["AuditOut"];
+export type ChainStatus = Schema["ChainStatus"];
+export type Vendor = Schema["VendorOut"];
+export type VendorDetail = Schema["VendorDetail"];
+export type PurchaseOrder = Schema["PurchaseOrderOut"];
+export type Invoice = Schema["InvoiceOut"];
+export type Payment = Schema["PaymentOut"];
+export type Transaction = Schema["TransactionOut"];
+export type Document = Schema["DocumentOut"];
+export type Upload = Schema["UploadOut"];
+export type ImportResult = Schema["ImportResult"];
+export type Totals = Schema["Overview"];
+export type Page<T, C = string> = { items: T[]; next_cursor?: C | null };
+export type Readiness = { status: string; checks: Record<string, string> };
+export type DocumentContent = Schema["DocumentContent"];
+export type SearchHit = Schema["SearchHit"];
+export type Case = Schema["CaseOut"];
+export type CaseList = Schema["CaseList"];
+export type CaseDetail = Schema["CaseDetail"];
+export type AgentRun = Schema["RunOut"];
+export type MonitoringResult = Schema["MonitoringResult"];
+export type Approval = Schema["ApprovalOut"];
+export type Risk = Schema["Risk"];
+export type Bar = Schema["Bar"];
+export type PendingApproval = Schema["PendingApproval"];
+export type Moment = Schema["Moment"];
+export type RecordView = Schema["RecordView"];
+export type CaseSummary = Schema["CaseOut"];
+export type VendorGraph = Schema["VendorGraph"];
+export type GraphNode = Schema["GraphNode"];

@@ -1,0 +1,211 @@
+{
+  "measured_at": "2026-12-30T17:08:45+00:00",
+  "note": "Synthetic data; rules written by the data's author. No model involved.",
+  "recall": 1.0,
+  "alerts": 23,
+  "alerts_not_in_labels": 2,
+  "rule_errors": [],
+  "per_rule": {
+    "DUP_INVOICE": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 0
+    },
+    "DUP_PAYMENT": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 0
+    },
+    "PO_MISMATCH": {
+      "expected_scenarios": 3,
+      "found": 3,
+      "alerts_total": 3,
+      "alerts_not_in_labels": 0
+    },
+    "NO_APPROVAL": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 3,
+      "alerts_not_in_labels": 1
+    },
+    "NO_REFERENCE": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 0
+    },
+    "OVER_THRESHOLD": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 1,
+      "alerts_not_in_labels": 0
+    },
+    "SPLIT_PURCHASE": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 1,
+      "alerts_not_in_labels": 0
+    },
+    "AMOUNT_OUTLIER": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 1,
+      "alerts_not_in_labels": 0
+    },
+    "SHARED_ACCOUNT": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 0
+    },
+    "QTY_MISMATCH": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 1
+    },
+    "PRICE_ABOVE_CONTRACT": {
+      "expected_scenarios": 2,
+      "found": 2,
+      "alerts_total": 2,
+      "alerts_not_in_labels": 0
+    },
+    "EXPENSE_LIMIT": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 1,
+      "alerts_not_in_labels": 0
+    },
+    "DUP_EXPENSE": {
+      "expected_scenarios": 1,
+      "found": 1,
+      "alerts_total": 1,
+      "alerts_not_in_labels": 0
+    }
+  },
+  "exposure_exact_matches": 18,
+  "exposure": [
+    {
+      "scenario": "S01",
+      "expected": "200000.00",
+      "computed": "200000.00",
+      "match": true
+    },
+    {
+      "scenario": "S02",
+      "expected": "0.00",
+      "computed": "14750.00",
+      "match": false
+    },
+    {
+      "scenario": "S03",
+      "expected": "212400.00",
+      "computed": "212400.00",
+      "match": true
+    },
+    {
+      "scenario": "S04",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S05",
+      "expected": "210925.00",
+      "computed": "210925.00",
+      "match": true
+    },
+    {
+      "scenario": "S06",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S07",
+      "expected": "826000.00",
+      "computed": "826000.00",
+      "match": true
+    },
+    {
+      "scenario": "S08",
+      "expected": "519200.00",
+      "computed": "519200.00",
+      "match": true
+    },
+    {
+      "scenario": "S09",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S10",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S11",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S12",
+      "expected": "0.00",
+      "computed": "0",
+      "match": true
+    },
+    {
+      "scenario": "S13",
+      "expected": "292050.00",
+      "computed": "292050.00",
+      "match": true
+    },
+    {
+      "scenario": "S14",
+      "expected": "187450.00",
+      "computed": "187450.00",
+      "match": true
+    },
+    {
+      "scenario": "S15",
+      "expected": "44250.00",
+      "computed": "44250.00",
+      "match": true
+    },
+    {
+      "scenario": "S16",
+      "expected": "31860.00",
+      "computed": "31860.00",
+      "match": true
+    },
+    {
+      "scenario": "S17",
+      "expected": "0.00",
+      "computed": "31152.00",
+      "match": false
+    },
+    {
+      "scenario": "S18",
+      "expected": "6500.00",
+      "computed": "6500.00",
+      "match": true
+    },
+    {
+      "scenario": "S19",
+      "expected": "9840.00",
+      "computed": "9840.00",
+      "match": true
+    },
+    {
+      "scenario": "S20",
+      "expected": "115050.00",
+      "computed": "115050.00",
+      "match": true
+    }
+  ]
+}

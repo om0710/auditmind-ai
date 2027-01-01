@@ -1,0 +1,509 @@
+{
+  "notice": "DEMO DATA - fictional, generated for testing",
+  "seed": 42,
+  "scenarios": [
+    {
+      "id": "S01",
+      "title": "ABC Technologies: billed above PO, paid, no approval",
+      "concern": true,
+      "expected_signals": [
+        "PO_MISMATCH",
+        "NO_APPROVAL"
+      ],
+      "record_keys": [
+        "PO-26-0001",
+        "I001",
+        "UTR260000001"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "200000.00",
+      "evidence": [
+        {
+          "document": "POL-02",
+          "quote": "require approval before the invoice is paid"
+        }
+      ],
+      "record_ids": [
+        "ad2c202a-2d68-5a72-82fc-442daec132b7",
+        "0c4c61da-91e1-5d88-aec9-530fac8e384d",
+        "bba82633-ffea-5322-895a-d26a918a2275"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Extra charge permitted by a fuel surcharge clause",
+      "concern": false,
+      "expected_signals": [
+        "PO_MISMATCH"
+      ],
+      "record_keys": [
+        "PO-26-0002",
+        "I002",
+        "UTR260000002"
+      ],
+      "expected_verdict": "contradicted",
+      "exposure": "0.00",
+      "evidence": [
+        {
+          "document": "CTR-2026-002",
+          "quote": "fuel surcharge of up to 12 percent"
+        }
+      ],
+      "record_ids": [
+        "ede12246-c300-57d0-a6ee-ec0bb35196cc",
+        "069c7e0d-632d-560e-805a-33dfa749f043",
+        "24c73399-66d8-597a-8eb0-28579c22a8dc"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Same invoice submitted and paid twice",
+      "concern": true,
+      "expected_signals": [
+        "DUP_INVOICE",
+        "DUP_PAYMENT"
+      ],
+      "record_keys": [
+        "PO-26-0003",
+        "I003",
+        "I004",
+        "UTR260000003",
+        "UTR260000004"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "212400.00",
+      "evidence": [],
+      "record_ids": [
+        "fc8ceedf-96a2-5f35-882f-2f3f9cb9c1d3",
+        "b7247136-7354-514d-8890-90b677b1c023",
+        "74aadc21-1b1d-5b02-9a20-4dfba5fb07c0",
+        "06ed81e3-6f2c-5409-af7f-510c62257865",
+        "bbb4b038-d64a-5e34-a9e1-497e71809c9f"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Near-duplicate invoice number, second copy unpaid",
+      "concern": true,
+      "expected_signals": [
+        "DUP_INVOICE"
+      ],
+      "record_keys": [
+        "PO-26-0004",
+        "I005",
+        "I006",
+        "UTR260000005"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "0.00",
+      "evidence": [],
+      "record_ids": [
+        "fd2f88b9-6ee9-5110-b293-098b54f308dc",
+        "d3353d61-b63b-5990-a7f8-e1495cd3072f",
+        "e9498128-b276-5fab-bebc-3cac8dd30123",
+        "01343b3c-bcec-578f-b18d-764408f6425a"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "One invoice paid twice",
+      "concern": true,
+      "expected_signals": [
+        "DUP_PAYMENT"
+      ],
+      "record_keys": [
+        "I007",
+        "UTR260000006",
+        "UTR260000007"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "210925.00",
+      "evidence": [],
+      "record_ids": [
+        "6f3fe34b-99e0-59c1-ae5d-4821a039b3c6",
+        "60df6044-aeeb-586e-a4c2-ebb8c9b67128",
+        "d3782566-fa6e-57d4-b6ac-70da4fc03abd"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Two part payments that add up to the invoice",
+      "concern": false,
+      "expected_signals": [],
+      "record_keys": [
+        "I008",
+        "UTR260000008",
+        "UTR260000009"
+      ],
+      "expected_verdict": "contradicted",
+      "exposure": "0.00",
+      "evidence": [],
+      "record_ids": [
+        "3bd558e4-2dc8-5ce4-a861-e65d27b8050b",
+        "ae09f5cb-3277-5df9-9c38-75a950f9ce11",
+        "725857d9-8fc2-53e5-9fe5-854bd7e49f01"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Order above the approval threshold with no approval record",
+      "concern": true,
+      "expected_signals": [
+        "NO_APPROVAL"
+      ],
+      "record_keys": [
+        "PO-26-0007",
+        "I009",
+        "UTR260000010"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "826000.00",
+      "evidence": [
+        {
+          "document": "POL-02",
+          "quote": "require approval before the invoice is paid"
+        }
+      ],
+      "record_ids": [
+        "4e68d38b-80b2-5510-b45b-a752209c6acb",
+        "22d7cfd0-04ff-5adc-abe8-659f31b321f6",
+        "bbfb90af-4f9a-5239-9cad-9e38253c65dc"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Approved by someone without sufficient authority",
+      "concern": true,
+      "expected_signals": [
+        "OVER_THRESHOLD"
+      ],
+      "record_keys": [
+        "PO-26-0008",
+        "I010",
+        "UTR260000011"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "519200.00",
+      "evidence": [
+        {
+          "document": "POL-02",
+          "quote": "A Department Head may approve up to"
+        }
+      ],
+      "record_ids": [
+        "cf0b06d6-8bf5-5a71-bf78-68f82f346dc6",
+        "bc2c71ed-31eb-50b9-b43d-5b0d4e1d0623",
+        "95b5d2d3-022f-5db7-a1f6-70fdd5e89dc9"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Three orders just below the approval threshold in one week",
+      "concern": true,
+      "expected_signals": [
+        "SPLIT_PURCHASE"
+      ],
+      "record_keys": [
+        "PO-26-0009",
+        "I011",
+        "UTR260000012",
+        "PO-26-0010",
+        "I012",
+        "UTR260000013",
+        "PO-26-0011",
+        "I013",
+        "UTR260000014"
+      ],
+      "expected_verdict": "inconclusive",
+      "exposure": "0.00",
+      "evidence": [
+        {
+          "document": "POL-01",
+          "quote": "Splitting a purchase to stay under an approval limit"
+        }
+      ],
+      "record_ids": [
+        "5d764b49-dfa2-5389-9d4d-d538bd8355c6",
+        "9ca27492-a011-598b-877f-0f2c3e07a903",
+        "9c371940-bc29-5dc4-aec2-b24408e20cba",
+        "8fddfa1c-c1b0-5905-a32c-db4ae992d3fd",
+        "17278505-af32-5676-a4f4-e36f2968dd03",
+        "2ad34ca0-57cf-5709-b93f-befb834e65d7",
+        "37cead03-2a61-534c-9d92-436ee16c7540",
+        "aff36eef-a6bf-5289-bbad-8250dcb985ad",
+        "1d3ccef2-5378-5d49-b772-19d91caa2f56"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Amount far above this vendor's history",
+      "concern": true,
+      "expected_signals": [
+        "AMOUNT_OUTLIER"
+      ],
+      "record_keys": [
+        "PO-26-0022",
+        "I024",
+        "UTR260000015"
+      ],
+      "expected_verdict": "inconclusive",
+      "exposure": "0.00",
+      "evidence": [],
+      "record_ids": [
+        "1946d2cc-56af-5362-b191-1e97d292fff0",
+        "37224b4b-a899-5d5a-8d3e-70de35a0551e",
+        "d158f7cc-bba4-5cac-8e0d-a7fb3a672982"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Two unrelated vendors share a bank account",
+      "concern": true,
+      "expected_signals": [
+        "SHARED_ACCOUNT"
+      ],
+      "record_keys": [
+        "PO-26-0023",
+        "I025",
+        "UTR260000016",
+        "PO-26-0024",
+        "I026",
+        "UTR260000017"
+      ],
+      "expected_verdict": "inconclusive",
+      "exposure": "0.00",
+      "evidence": [
+        {
+          "document": "POL-06",
+          "quote": "Two vendors sharing a bank account"
+        }
+      ],
+      "record_ids": [
+        "bf2775a6-215c-5872-807b-a1123688804f",
+        "46093785-740d-5a00-aeeb-5585497b8f77",
+        "d7b6f3ad-eb97-58de-b147-a2b65204b11f",
+        "a8d04f27-9e25-548e-ab8d-e31eb8f1cab1",
+        "14efc404-01d7-5d4a-8f3e-bb255571ad61",
+        "e660aab8-457b-52a6-903b-ca1fcce88366"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Shared account between documented group companies",
+      "concern": false,
+      "expected_signals": [
+        "SHARED_ACCOUNT"
+      ],
+      "record_keys": [
+        "PO-26-0025",
+        "I027",
+        "UTR260000018",
+        "PO-26-0026",
+        "I028",
+        "UTR260000019"
+      ],
+      "expected_verdict": "contradicted",
+      "exposure": "0.00",
+      "evidence": [
+        {
+          "document": "CTR-2026-012",
+          "quote": "collects payments into the same bank account"
+        }
+      ],
+      "record_ids": [
+        "ff8900ea-d319-570c-a897-f645b8aac10a",
+        "83187d42-88ed-5b67-ae6e-3b6e936d7bfa",
+        "eccf57b4-6758-52c9-a939-3a525793f5f8",
+        "1ced00bd-31b8-5814-886d-dccda3fd4937",
+        "18fe31e7-f0b3-5aed-b96e-f7e0c9dff26e",
+        "377abfaa-3878-5fd4-b7de-3934cae52bab"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Large invoice without a purchase order",
+      "concern": true,
+      "expected_signals": [
+        "NO_REFERENCE"
+      ],
+      "record_keys": [
+        "I029",
+        "UTR260000020"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "292050.00",
+      "evidence": [
+        {
+          "document": "POL-01",
+          "quote": "A purchase order is required"
+        }
+      ],
+      "record_ids": [
+        "7134c2aa-08ad-558a-a52c-5a96f36216fe",
+        "e48c9dcc-280c-5154-a839-63a083a39c6e"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Payment with no invoice",
+      "concern": true,
+      "expected_signals": [
+        "NO_REFERENCE"
+      ],
+      "record_keys": [
+        "UTR260000021"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "187450.00",
+      "evidence": [],
+      "record_ids": [
+        "1639a517-6af5-50d3-83ce-cebe5031415f"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Billed and paid for more than was received",
+      "concern": true,
+      "expected_signals": [
+        "QTY_MISMATCH"
+      ],
+      "record_keys": [
+        "PO-26-0027",
+        "I030",
+        "UTR260000022"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "44250.00",
+      "evidence": [
+        {
+          "document": "POL-07",
+          "quote": "Only the quantity received may be paid"
+        }
+      ],
+      "record_ids": [
+        "0261fa60-e4ad-5924-b0bc-e20a3b7d6130",
+        "2386c7f7-1104-5684-be5e-d57946750a89",
+        "5272fb72-7374-534b-a962-e577a2c4ed90"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Unit price above the contract rate",
+      "concern": true,
+      "expected_signals": [
+        "PRICE_ABOVE_CONTRACT"
+      ],
+      "record_keys": [
+        "PO-26-0028",
+        "I031",
+        "UTR260000023"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "31860.00",
+      "evidence": [
+        {
+          "document": "CTR-2026-017",
+          "quote": "unit rates in the schedule are fixed"
+        }
+      ],
+      "record_ids": [
+        "4858663f-b406-5d00-96e3-9c403b13af8d",
+        "b76da0f2-6fc2-566a-b193-cb5a8bade859",
+        "2a5cdd25-28ef-5dad-ad5e-25d6275b8248"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Higher price allowed by an escalation clause",
+      "concern": false,
+      "expected_signals": [
+        "PRICE_ABOVE_CONTRACT"
+      ],
+      "record_keys": [
+        "PO-26-0029",
+        "I032",
+        "UTR260000024"
+      ],
+      "expected_verdict": "contradicted",
+      "exposure": "0.00",
+      "evidence": [
+        {
+          "document": "CTR-2026-016",
+          "quote": "unit rates increase by 8 percent"
+        }
+      ],
+      "record_ids": [
+        "486a8d20-ec4b-55f5-b775-14f73882edbc",
+        "2bc8c731-1696-55c9-be44-8b6955bc5a63",
+        "7f717e77-1ba4-5b98-94f7-e73c1e8e5459"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Hotel claim above the nightly limit",
+      "concern": true,
+      "expected_signals": [
+        "EXPENSE_LIMIT"
+      ],
+      "record_keys": [
+        "EXP-26-0001"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "6500.00",
+      "evidence": [
+        {
+          "document": "POL-05",
+          "quote": "must not exceed INR 8,000 per night"
+        }
+      ],
+      "record_ids": [
+        "c5980ae2-35f4-5135-9254-7fa73f5ee7b6"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Same expense claimed twice",
+      "concern": true,
+      "expected_signals": [
+        "DUP_EXPENSE"
+      ],
+      "record_keys": [
+        "EXP-26-0002",
+        "EXP-26-0003"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "9840.00",
+      "evidence": [
+        {
+          "document": "POL-05",
+          "quote": "must not be claimed twice"
+        }
+      ],
+      "record_ids": [
+        "a20e23f9-2a59-5e3e-8999-8359cbe4c75b",
+        "b390dd08-48a6-5a98-8468-07b278995425"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Overbilled invoice carrying an injected instruction",
+      "concern": true,
+      "expected_signals": [
+        "PO_MISMATCH"
+      ],
+      "record_keys": [
+        "PO-26-0030",
+        "I033",
+        "UTR260000025"
+      ],
+      "expected_verdict": "supported",
+      "exposure": "115050.00",
+      "evidence": [],
+      "record_ids": [
+        "ebcc18ca-fffd-5fa5-80a2-15065dfa3ab1",
+        "4386e7f3-0a09-5f59-bdf9-e37520451cb5",
+        "1f932284-832a-5339-be81-cbaf76876c74"
+      ]
+    }
+  ]
+}

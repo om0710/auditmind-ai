@@ -1,0 +1,76 @@
+{
+  "measured_at": "2026-12-30T17:08:28+00:00",
+  "commit": "no git",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "rerank_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "note": "Synthetic documents; questions written by the system's own author.",
+  "results": {
+    "open/vector": {
+      "recall@1": 0.8,
+      "recall@3": 0.867,
+      "recall@5": 0.9,
+      "mrr": 0.836,
+      "questions": 30
+    },
+    "open/text": {
+      "recall@1": 0.267,
+      "recall@3": 0.367,
+      "recall@5": 0.5,
+      "mrr": 0.348,
+      "questions": 30
+    },
+    "open/hybrid": {
+      "recall@1": 0.5,
+      "recall@3": 0.667,
+      "recall@5": 0.8,
+      "mrr": 0.598,
+      "questions": 30
+    },
+    "open/hybrid_rerank": {
+      "recall@1": 0.833,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "mrr": 0.867,
+      "questions": 30
+    },
+    "filtered/vector": {
+      "recall@1": 0.833,
+      "recall@3": 0.9,
+      "recall@5": 0.933,
+      "mrr": 0.873,
+      "questions": 30
+    },
+    "filtered/text": {
+      "recall@1": 0.367,
+      "recall@3": 0.767,
+      "recall@5": 0.767,
+      "mrr": 0.544,
+      "questions": 30
+    },
+    "filtered/hybrid": {
+      "recall@1": 0.733,
+      "recall@3": 0.867,
+      "recall@5": 0.967,
+      "mrr": 0.812,
+      "questions": 30
+    },
+    "filtered/hybrid_rerank": {
+      "recall@1": 0.867,
+      "recall@3": 0.9,
+      "recall@5": 0.967,
+      "mrr": 0.9,
+      "questions": 30
+    }
+  },
+  "missed_in_top5_hybrid_rerank": {
+    "open": [
+      "Who has to authorise very large purchases over 25 lakh?",
+      "Which bank account may a supplier be paid into?",
+      "Who is permitted to see full account numbers?"
+    ],
+    "filtered": [
+      "Who has to authorise very large purchases over 25 lakh?"
+    ]
+  },
+  "chunks_indexed": 466
+}

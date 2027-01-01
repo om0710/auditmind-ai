@@ -1,0 +1,71 @@
+{
+  "measured_at": "2026-12-30T17:19:11+00:00",
+  "model": null,
+  "limits": "One run on one laptop, seed 42, throwaway database, one case at a time, language model off, knowledge graph off.",
+  "cases": 19,
+  "alerts": 23,
+  "cases_completed_without_failed_agent": 19,
+  "failed_agent_runs": 0,
+  "tool_calls": 72,
+  "tool_calls_succeeded": 62,
+  "failed_tool_calls": {
+    "get_graph_signals: GraphUnavailable": 10
+  },
+  "model_tokens": 0,
+  "labelled_records_shown_as_verified_evidence": {
+    "shown": 54,
+    "of": 66,
+    "missing": [
+      "S11: ['PO-26-0023', 'PO-26-0024', 'UTR260000016', 'UTR260000017', 'V011-2025', 'V021-2026']",
+      "S12: ['PO-26-0025', 'PO-26-0026', 'UTR260000018', 'UTR260000019', 'V012-2027', 'V013-2028']"
+    ]
+  },
+  "monitoring_ms": 151,
+  "case_ms": {
+    "n": 19,
+    "p50": 351.0,
+    "p95": 845.7
+  },
+  "agent_ms": {
+    "contract_intelligence": {
+      "n": 7,
+      "p50": 432,
+      "p95": 577
+    },
+    "evidence_collection": {
+      "n": 19,
+      "p50": 0,
+      "p95": 0
+    },
+    "financial_analysis": {
+      "n": 19,
+      "p50": 0,
+      "p95": 0
+    },
+    "investigation_verification": {
+      "n": 19,
+      "p50": 0,
+      "p95": 0
+    },
+    "invoice_intelligence": {
+      "n": 12,
+      "p50": 0.0,
+      "p95": 0
+    },
+    "policy_compliance": {
+      "n": 11,
+      "p50": 110,
+      "p95": 376
+    },
+    "report_generation": {
+      "n": 19,
+      "p50": 0,
+      "p95": 0
+    },
+    "vendor_intelligence": {
+      "n": 10,
+      "p50": 8.5,
+      "p95": 18
+    }
+  }
+}

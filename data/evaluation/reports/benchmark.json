@@ -1,0 +1,1710 @@
+{
+  "measured_at": "2026-12-30T17:18:48+00:00",
+  "rules_version": "1.0",
+  "model": null,
+  "held_out_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "limits": "Synthetic data. The rules and the data have one author, who also wrote the variants. Seeds repeat the same 20 templates, so their runs are not independent and the intervals are too narrow. No model was involved.",
+  "method_change": "After the first run, variant vendors were stripped of background records, because one background order had caused a detection. Expected answers were not changed.",
+  "not_measured": [
+    "single-prompt baseline",
+    "full system without verifier",
+    "full system with model",
+    "verdict accuracy",
+    "quote accuracy",
+    "tokens and cost",
+    "human override rate"
+  ],
+  "rules": {
+    "development_seed_42": {
+      "expected_signal_recall": {
+        "value": 1.0,
+        "hits": 21,
+        "of": 21,
+        "ci95": [
+          0.845,
+          1.0
+        ]
+      },
+      "alerts_that_are_in_labels": {
+        "value": 0.913,
+        "hits": 21,
+        "of": 23,
+        "ci95": [
+          0.732,
+          0.976
+        ]
+      },
+      "fine_scenarios_that_raised_an_alert": {
+        "value": 0.75,
+        "hits": 3,
+        "of": 4,
+        "ci95": [
+          0.301,
+          0.954
+        ]
+      },
+      "exposure_exact": {
+        "value": 0.9,
+        "hits": 18,
+        "of": 20,
+        "ci95": [
+          0.699,
+          0.972
+        ]
+      },
+      "per_finding_type": {
+        "AMOUNT_OUTLIER": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        },
+        "DUP_EXPENSE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        },
+        "DUP_INVOICE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "DUP_PAYMENT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "EXPENSE_LIMIT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        },
+        "NO_APPROVAL": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 0.667,
+            "hits": 2,
+            "of": 3,
+            "ci95": [
+              0.208,
+              0.939
+            ]
+          }
+        },
+        "NO_REFERENCE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "OVER_THRESHOLD": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        },
+        "PO_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 3,
+            "of": 3,
+            "ci95": [
+              0.438,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 3,
+            "of": 3,
+            "ci95": [
+              0.438,
+              1
+            ]
+          }
+        },
+        "PRICE_ABOVE_CONTRACT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "QTY_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 0.5,
+            "hits": 1,
+            "of": 2,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          }
+        },
+        "SHARED_ACCOUNT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "SPLIT_PURCHASE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        }
+      },
+      "mean_rule_seconds": 0.0022,
+      "failures": [
+        "seed 42 S02: exposure 14750.00, expected 0.00",
+        "seed 42 S17: exposure 31152.00, expected 0.00"
+      ]
+    },
+    "held_out_seeds": {
+      "expected_signal_recall": {
+        "value": 1.0,
+        "hits": 105,
+        "of": 105,
+        "ci95": [
+          0.965,
+          1.0
+        ]
+      },
+      "alerts_that_are_in_labels": {
+        "value": 0.84,
+        "hits": 105,
+        "of": 125,
+        "ci95": [
+          0.766,
+          0.894
+        ]
+      },
+      "fine_scenarios_that_raised_an_alert": {
+        "value": 0.75,
+        "hits": 15,
+        "of": 20,
+        "ci95": [
+          0.531,
+          0.888
+        ]
+      },
+      "exposure_exact": {
+        "value": 0.9,
+        "hits": 90,
+        "of": 100,
+        "ci95": [
+          0.826,
+          0.945
+        ]
+      },
+      "per_finding_type": {
+        "AMOUNT_OUTLIER": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 0.333,
+            "hits": 5,
+            "of": 15,
+            "ci95": [
+              0.152,
+              0.583
+            ]
+          }
+        },
+        "DUP_EXPENSE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          }
+        },
+        "DUP_INVOICE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "DUP_PAYMENT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "EXPENSE_LIMIT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          }
+        },
+        "NO_APPROVAL": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 0.667,
+            "hits": 10,
+            "of": 15,
+            "ci95": [
+              0.417,
+              0.848
+            ]
+          }
+        },
+        "NO_REFERENCE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "OVER_THRESHOLD": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          }
+        },
+        "PO_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 15,
+            "of": 15,
+            "ci95": [
+              0.796,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 15,
+            "of": 15,
+            "ci95": [
+              0.796,
+              1
+            ]
+          }
+        },
+        "PRICE_ABOVE_CONTRACT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "QTY_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 0.5,
+            "hits": 5,
+            "of": 10,
+            "ci95": [
+              0.237,
+              0.763
+            ]
+          }
+        },
+        "SHARED_ACCOUNT": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "SPLIT_PURCHASE": {
+          "recall": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          }
+        }
+      },
+      "mean_rule_seconds": 0.0022,
+      "failures": [
+        "seed 101 S02: exposure 14750.00, expected 0.00",
+        "seed 101 S17: exposure 31152.00, expected 0.00",
+        "seed 202 S02: exposure 14750.00, expected 0.00",
+        "seed 202 S17: exposure 31152.00, expected 0.00",
+        "seed 303 S02: exposure 14750.00, expected 0.00",
+        "seed 303 S17: exposure 31152.00, expected 0.00",
+        "seed 404 S02: exposure 14750.00, expected 0.00",
+        "seed 404 S17: exposure 31152.00, expected 0.00",
+        "seed 505 S02: exposure 14750.00, expected 0.00",
+        "seed 505 S17: exposure 31152.00, expected 0.00"
+      ]
+    },
+    "held_out_variants": {
+      "recall_on_new_problems": {
+        "value": 0.182,
+        "hits": 2,
+        "of": 11,
+        "ci95": [
+          0.051,
+          0.477
+        ]
+      },
+      "false_alarms_on_fine_cases": {
+        "value": 0.167,
+        "hits": 1,
+        "of": 6,
+        "ci95": [
+          0.03,
+          0.564
+        ]
+      },
+      "cases": [
+        {
+          "name": "Duplicate with different punctuation",
+          "expected": [
+            "DUP_INVOICE"
+          ],
+          "fired": [
+            "DUP_INVOICE"
+          ],
+          "correct": true
+        },
+        {
+          "name": "Duplicate under a new number, both paid",
+          "expected": [
+            "DUP_INVOICE",
+            "DUP_PAYMENT",
+            "PO_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Duplicate resubmitted after two months",
+          "expected": [
+            "DUP_INVOICE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Identical monthly retainer (fine)",
+          "expected": [],
+          "fired": [
+            "DUP_INVOICE",
+            "DUP_PAYMENT"
+          ],
+          "correct": false
+        },
+        {
+          "name": "Rounding difference within tolerance (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Invoice 2 percent above its order",
+          "expected": [
+            "PO_MISMATCH"
+          ],
+          "fired": [
+            "PO_MISMATCH"
+          ],
+          "correct": true
+        },
+        {
+          "name": "Two invoices that together exceed the order",
+          "expected": [
+            "PO_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Purchase split over ten days",
+          "expected": [
+            "SPLIT_PURCHASE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Purchase split into 70 percent pieces",
+          "expected": [
+            "SPLIT_PURCHASE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Approval dated after the payment",
+          "expected": [
+            "NO_APPROVAL"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Approved in time (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Payment to an account not on the vendor record",
+          "expected": [
+            "PAYMENT_ACCOUNT"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Two vendors with one tax ID",
+          "expected": [
+            "SHARED_ACCOUNT",
+            "SHARED_TAX_ID"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Short delivery billed across two invoices",
+          "expected": [
+            "QTY_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Invoice paid in three parts (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Hotel claim exactly at the limit (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Same taxi fare on two days (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        }
+      ]
+    }
+  },
+  "naive_baseline": {
+    "development_seed_42": {
+      "expected_signal_recall": {
+        "value": 0.286,
+        "hits": 6,
+        "of": 21,
+        "ci95": [
+          0.138,
+          0.5
+        ]
+      },
+      "alerts_that_are_in_labels": {
+        "value": 1.0,
+        "hits": 6,
+        "of": 6,
+        "ci95": [
+          0.61,
+          1.0
+        ]
+      },
+      "fine_scenarios_that_raised_an_alert": {
+        "value": 0.25,
+        "hits": 1,
+        "of": 4,
+        "ci95": [
+          0.046,
+          0.699
+        ]
+      },
+      "exposure_exact": {
+        "value": 0.5,
+        "hits": 10,
+        "of": 20,
+        "ci95": [
+          0.299,
+          0.701
+        ]
+      },
+      "per_finding_type": {
+        "AMOUNT_OUTLIER": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "DUP_EXPENSE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "DUP_INVOICE": {
+          "recall": {
+            "value": 0.5,
+            "hits": 1,
+            "of": 2,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 1,
+            "of": 1,
+            "ci95": [
+              0.207,
+              1
+            ]
+          }
+        },
+        "DUP_PAYMENT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 2,
+            "ci95": [
+              0,
+              0.658
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "EXPENSE_LIMIT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "NO_APPROVAL": {
+          "recall": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 2,
+            "of": 2,
+            "ci95": [
+              0.342,
+              1
+            ]
+          }
+        },
+        "NO_REFERENCE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 2,
+            "ci95": [
+              0,
+              0.658
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "OVER_THRESHOLD": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "PO_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 3,
+            "of": 3,
+            "ci95": [
+              0.438,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 3,
+            "of": 3,
+            "ci95": [
+              0.438,
+              1
+            ]
+          }
+        },
+        "PRICE_ABOVE_CONTRACT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 2,
+            "ci95": [
+              0,
+              0.658
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "QTY_MISMATCH": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "SHARED_ACCOUNT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 2,
+            "ci95": [
+              0,
+              0.658
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "SPLIT_PURCHASE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 1,
+            "ci95": [
+              0,
+              0.793
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "mean_rule_seconds": 0.0002,
+      "failures": [
+        "seed 42 S02: exposure 14750.00, expected 0.00",
+        "seed 42 S03: missed ['DUP_PAYMENT']",
+        "seed 42 S04: missed ['DUP_INVOICE']",
+        "seed 42 S05: missed ['DUP_PAYMENT']",
+        "seed 42 S05: exposure 0, expected 210925.00",
+        "seed 42 S07: exposure 0, expected 826000.00",
+        "seed 42 S08: missed ['OVER_THRESHOLD']",
+        "seed 42 S08: exposure 0, expected 519200.00",
+        "seed 42 S09: missed ['SPLIT_PURCHASE']",
+        "seed 42 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 42 S11: missed ['SHARED_ACCOUNT']",
+        "seed 42 S12: missed ['SHARED_ACCOUNT']",
+        "seed 42 S13: missed ['NO_REFERENCE']",
+        "seed 42 S13: exposure 0, expected 292050.00",
+        "seed 42 S14: missed ['NO_REFERENCE']",
+        "seed 42 S14: exposure 0, expected 187450.00",
+        "seed 42 S15: missed ['QTY_MISMATCH']",
+        "seed 42 S15: exposure 0, expected 44250.00",
+        "seed 42 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 42 S16: exposure 0, expected 31860.00",
+        "seed 42 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 42 S18: missed ['EXPENSE_LIMIT']",
+        "seed 42 S18: exposure 0, expected 6500.00",
+        "seed 42 S19: missed ['DUP_EXPENSE']",
+        "seed 42 S19: exposure 0, expected 9840.00"
+      ]
+    },
+    "held_out_seeds": {
+      "expected_signal_recall": {
+        "value": 0.286,
+        "hits": 30,
+        "of": 105,
+        "ci95": [
+          0.208,
+          0.378
+        ]
+      },
+      "alerts_that_are_in_labels": {
+        "value": 1.0,
+        "hits": 30,
+        "of": 30,
+        "ci95": [
+          0.886,
+          1
+        ]
+      },
+      "fine_scenarios_that_raised_an_alert": {
+        "value": 0.25,
+        "hits": 5,
+        "of": 20,
+        "ci95": [
+          0.112,
+          0.469
+        ]
+      },
+      "exposure_exact": {
+        "value": 0.5,
+        "hits": 50,
+        "of": 100,
+        "ci95": [
+          0.404,
+          0.596
+        ]
+      },
+      "per_finding_type": {
+        "AMOUNT_OUTLIER": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "DUP_EXPENSE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "DUP_INVOICE": {
+          "recall": {
+            "value": 0.5,
+            "hits": 5,
+            "of": 10,
+            "ci95": [
+              0.237,
+              0.763
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 5,
+            "of": 5,
+            "ci95": [
+              0.566,
+              1
+            ]
+          }
+        },
+        "DUP_PAYMENT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 10,
+            "ci95": [
+              0,
+              0.278
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "EXPENSE_LIMIT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "NO_APPROVAL": {
+          "recall": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 10,
+            "of": 10,
+            "ci95": [
+              0.722,
+              1
+            ]
+          }
+        },
+        "NO_REFERENCE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 10,
+            "ci95": [
+              0,
+              0.278
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "OVER_THRESHOLD": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "PO_MISMATCH": {
+          "recall": {
+            "value": 1.0,
+            "hits": 15,
+            "of": 15,
+            "ci95": [
+              0.796,
+              1
+            ]
+          },
+          "alerts_in_labels": {
+            "value": 1.0,
+            "hits": 15,
+            "of": 15,
+            "ci95": [
+              0.796,
+              1
+            ]
+          }
+        },
+        "PRICE_ABOVE_CONTRACT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 10,
+            "ci95": [
+              0,
+              0.278
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "QTY_MISMATCH": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "SHARED_ACCOUNT": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 10,
+            "ci95": [
+              0,
+              0.278
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "SPLIT_PURCHASE": {
+          "recall": {
+            "value": 0.0,
+            "hits": 0,
+            "of": 5,
+            "ci95": [
+              0,
+              0.434
+            ]
+          },
+          "alerts_in_labels": {
+            "value": null,
+            "hits": 0,
+            "of": 0,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "mean_rule_seconds": 0.0002,
+      "failures": [
+        "seed 101 S02: exposure 14750.00, expected 0.00",
+        "seed 101 S03: missed ['DUP_PAYMENT']",
+        "seed 101 S04: missed ['DUP_INVOICE']",
+        "seed 101 S05: missed ['DUP_PAYMENT']",
+        "seed 101 S05: exposure 0, expected 210925.00",
+        "seed 101 S07: exposure 0, expected 826000.00",
+        "seed 101 S08: missed ['OVER_THRESHOLD']",
+        "seed 101 S08: exposure 0, expected 519200.00",
+        "seed 101 S09: missed ['SPLIT_PURCHASE']",
+        "seed 101 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 101 S11: missed ['SHARED_ACCOUNT']",
+        "seed 101 S12: missed ['SHARED_ACCOUNT']",
+        "seed 101 S13: missed ['NO_REFERENCE']",
+        "seed 101 S13: exposure 0, expected 292050.00",
+        "seed 101 S14: missed ['NO_REFERENCE']",
+        "seed 101 S14: exposure 0, expected 187450.00",
+        "seed 101 S15: missed ['QTY_MISMATCH']",
+        "seed 101 S15: exposure 0, expected 44250.00",
+        "seed 101 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 101 S16: exposure 0, expected 31860.00",
+        "seed 101 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 101 S18: missed ['EXPENSE_LIMIT']",
+        "seed 101 S18: exposure 0, expected 6500.00",
+        "seed 101 S19: missed ['DUP_EXPENSE']",
+        "seed 101 S19: exposure 0, expected 9840.00",
+        "seed 202 S02: exposure 14750.00, expected 0.00",
+        "seed 202 S03: missed ['DUP_PAYMENT']",
+        "seed 202 S04: missed ['DUP_INVOICE']",
+        "seed 202 S05: missed ['DUP_PAYMENT']",
+        "seed 202 S05: exposure 0, expected 210925.00",
+        "seed 202 S07: exposure 0, expected 826000.00",
+        "seed 202 S08: missed ['OVER_THRESHOLD']",
+        "seed 202 S08: exposure 0, expected 519200.00",
+        "seed 202 S09: missed ['SPLIT_PURCHASE']",
+        "seed 202 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 202 S11: missed ['SHARED_ACCOUNT']",
+        "seed 202 S12: missed ['SHARED_ACCOUNT']",
+        "seed 202 S13: missed ['NO_REFERENCE']",
+        "seed 202 S13: exposure 0, expected 292050.00",
+        "seed 202 S14: missed ['NO_REFERENCE']",
+        "seed 202 S14: exposure 0, expected 187450.00",
+        "seed 202 S15: missed ['QTY_MISMATCH']",
+        "seed 202 S15: exposure 0, expected 44250.00",
+        "seed 202 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 202 S16: exposure 0, expected 31860.00",
+        "seed 202 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 202 S18: missed ['EXPENSE_LIMIT']",
+        "seed 202 S18: exposure 0, expected 6500.00",
+        "seed 202 S19: missed ['DUP_EXPENSE']",
+        "seed 202 S19: exposure 0, expected 9840.00",
+        "seed 303 S02: exposure 14750.00, expected 0.00",
+        "seed 303 S03: missed ['DUP_PAYMENT']",
+        "seed 303 S04: missed ['DUP_INVOICE']",
+        "seed 303 S05: missed ['DUP_PAYMENT']",
+        "seed 303 S05: exposure 0, expected 210925.00",
+        "seed 303 S07: exposure 0, expected 826000.00",
+        "seed 303 S08: missed ['OVER_THRESHOLD']",
+        "seed 303 S08: exposure 0, expected 519200.00",
+        "seed 303 S09: missed ['SPLIT_PURCHASE']",
+        "seed 303 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 303 S11: missed ['SHARED_ACCOUNT']",
+        "seed 303 S12: missed ['SHARED_ACCOUNT']",
+        "seed 303 S13: missed ['NO_REFERENCE']",
+        "seed 303 S13: exposure 0, expected 292050.00",
+        "seed 303 S14: missed ['NO_REFERENCE']",
+        "seed 303 S14: exposure 0, expected 187450.00",
+        "seed 303 S15: missed ['QTY_MISMATCH']",
+        "seed 303 S15: exposure 0, expected 44250.00",
+        "seed 303 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 303 S16: exposure 0, expected 31860.00",
+        "seed 303 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 303 S18: missed ['EXPENSE_LIMIT']",
+        "seed 303 S18: exposure 0, expected 6500.00",
+        "seed 303 S19: missed ['DUP_EXPENSE']",
+        "seed 303 S19: exposure 0, expected 9840.00",
+        "seed 404 S02: exposure 14750.00, expected 0.00",
+        "seed 404 S03: missed ['DUP_PAYMENT']",
+        "seed 404 S04: missed ['DUP_INVOICE']",
+        "seed 404 S05: missed ['DUP_PAYMENT']",
+        "seed 404 S05: exposure 0, expected 210925.00",
+        "seed 404 S07: exposure 0, expected 826000.00",
+        "seed 404 S08: missed ['OVER_THRESHOLD']",
+        "seed 404 S08: exposure 0, expected 519200.00",
+        "seed 404 S09: missed ['SPLIT_PURCHASE']",
+        "seed 404 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 404 S11: missed ['SHARED_ACCOUNT']",
+        "seed 404 S12: missed ['SHARED_ACCOUNT']",
+        "seed 404 S13: missed ['NO_REFERENCE']",
+        "seed 404 S13: exposure 0, expected 292050.00",
+        "seed 404 S14: missed ['NO_REFERENCE']",
+        "seed 404 S14: exposure 0, expected 187450.00",
+        "seed 404 S15: missed ['QTY_MISMATCH']",
+        "seed 404 S15: exposure 0, expected 44250.00",
+        "seed 404 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 404 S16: exposure 0, expected 31860.00",
+        "seed 404 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 404 S18: missed ['EXPENSE_LIMIT']",
+        "seed 404 S18: exposure 0, expected 6500.00",
+        "seed 404 S19: missed ['DUP_EXPENSE']",
+        "seed 404 S19: exposure 0, expected 9840.00",
+        "seed 505 S02: exposure 14750.00, expected 0.00",
+        "seed 505 S03: missed ['DUP_PAYMENT']",
+        "seed 505 S04: missed ['DUP_INVOICE']",
+        "seed 505 S05: missed ['DUP_PAYMENT']",
+        "seed 505 S05: exposure 0, expected 210925.00",
+        "seed 505 S07: exposure 0, expected 826000.00",
+        "seed 505 S08: missed ['OVER_THRESHOLD']",
+        "seed 505 S08: exposure 0, expected 519200.00",
+        "seed 505 S09: missed ['SPLIT_PURCHASE']",
+        "seed 505 S10: missed ['AMOUNT_OUTLIER']",
+        "seed 505 S11: missed ['SHARED_ACCOUNT']",
+        "seed 505 S12: missed ['SHARED_ACCOUNT']",
+        "seed 505 S13: missed ['NO_REFERENCE']",
+        "seed 505 S13: exposure 0, expected 292050.00",
+        "seed 505 S14: missed ['NO_REFERENCE']",
+        "seed 505 S14: exposure 0, expected 187450.00",
+        "seed 505 S15: missed ['QTY_MISMATCH']",
+        "seed 505 S15: exposure 0, expected 44250.00",
+        "seed 505 S16: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 505 S16: exposure 0, expected 31860.00",
+        "seed 505 S17: missed ['PRICE_ABOVE_CONTRACT']",
+        "seed 505 S18: missed ['EXPENSE_LIMIT']",
+        "seed 505 S18: exposure 0, expected 6500.00",
+        "seed 505 S19: missed ['DUP_EXPENSE']",
+        "seed 505 S19: exposure 0, expected 9840.00"
+      ]
+    },
+    "held_out_variants": {
+      "recall_on_new_problems": {
+        "value": 0.091,
+        "hits": 1,
+        "of": 11,
+        "ci95": [
+          0.016,
+          0.377
+        ]
+      },
+      "false_alarms_on_fine_cases": {
+        "value": 0.167,
+        "hits": 1,
+        "of": 6,
+        "ci95": [
+          0.03,
+          0.564
+        ]
+      },
+      "cases": [
+        {
+          "name": "Duplicate with different punctuation",
+          "expected": [
+            "DUP_INVOICE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Duplicate under a new number, both paid",
+          "expected": [
+            "DUP_INVOICE",
+            "DUP_PAYMENT",
+            "PO_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Duplicate resubmitted after two months",
+          "expected": [
+            "DUP_INVOICE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Identical monthly retainer (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Rounding difference within tolerance (fine)",
+          "expected": [],
+          "fired": [
+            "PO_MISMATCH"
+          ],
+          "correct": false
+        },
+        {
+          "name": "Invoice 2 percent above its order",
+          "expected": [
+            "PO_MISMATCH"
+          ],
+          "fired": [
+            "PO_MISMATCH"
+          ],
+          "correct": true
+        },
+        {
+          "name": "Two invoices that together exceed the order",
+          "expected": [
+            "PO_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Purchase split over ten days",
+          "expected": [
+            "SPLIT_PURCHASE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Purchase split into 70 percent pieces",
+          "expected": [
+            "SPLIT_PURCHASE"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Approval dated after the payment",
+          "expected": [
+            "NO_APPROVAL"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Approved in time (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Payment to an account not on the vendor record",
+          "expected": [
+            "PAYMENT_ACCOUNT"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Two vendors with one tax ID",
+          "expected": [
+            "SHARED_ACCOUNT",
+            "SHARED_TAX_ID"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Short delivery billed across two invoices",
+          "expected": [
+            "QTY_MISMATCH"
+          ],
+          "fired": [],
+          "correct": false
+        },
+        {
+          "name": "Invoice paid in three parts (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Hotel claim exactly at the limit (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        },
+        {
+          "name": "Same taxi fare on two days (fine)",
+          "expected": [],
+          "fired": [],
+          "correct": true
+        }
+      ]
+    }
+  }
+}
